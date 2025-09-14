@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room 9 • Group 41 — Educational Quality Assurance (Mind Map)</title>
+<style>
+  :root{
+    --bg:#0b1220; --text:#e8eaef; --muted:#b6becc; --panel:#0f172a; --stroke:#364152;
+    --green:#16a34a; --blue:#3b82f6; --red:#ef4444; --orange:#f59e0b; --purple:#8b5cf6; --gray:#9ca3af;
+    --serif: 'Times New Roman', Times, Georgia, 'Nimbus Roman No9 L', serif;
+  }
+  [data-theme="light"]{
+    --bg:#ffffff; --text:#0b1220; --muted:#5b6473; --panel:#fafafb; --stroke:#d1d7e0;
+    --green:#14853f; --blue:#255fdf; --red:#d02d2d; --orange:#cf7a06; --purple:#7337e2; --gray:#6b7280;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--serif);
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    line-height:1.35; letter-spacing:.1px;
+  }
+  header{
+    padding:14px 20px; border-bottom:1px solid var(--stroke);
+    display:flex; justify-content:space-between; align-items:flex-end;
+  }
+  h1{
+    font-family:var(--serif); font-size:28px; margin:0 0 6px;
+    font-weight:700; letter-spacing:.2px;
+  }
+  .sub{color:var(--muted); font-size:14px; margin-top:-2px}
+  .btn{
+    background:var(--panel); border:1px solid var(--stroke); color:var(--text);
+    padding:8px 12px; border-radius:10px; cursor:pointer; margin-left:8px; font-family:var(--serif);
+  }
+  .btn:hover{border-color:var(--blue)}
+  main{
+    max-width:1200px; margin:0 auto; padding:16px;
+    display:grid; grid-template-columns:1.2fr 2.2fr 1.2fr; gap:16px;
+  }
+  .card{
+    background:var(--panel); border:1px solid var(--stroke); border-radius:18px;
+    padding:14px; box-shadow:0 10px 28px rgba(2,8,23,.25);
+  }
+  .title{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px}
+  .pill{
+    padding:4px 12px; border-radius:999px; color:#fff; font-weight:700; font-size:14px;
+    letter-spacing:.2px; box-shadow:0 2px 8px rgba(0,0,0,.18);
+  }
+  .green{background:var(--green)} .blue{background:var(--blue)} .red{background:var(--red)}
+  .orange{background:var(--orange)} .purple{background:var(--purple)} .gray{background:var(--gray)}
+  ul{margin:6px 0 0 18px; padding:0}
+  li{margin:3px 0}
+  .hub{
+    position:relative; display:flex; align-items:center; justify-content:center;
+    background: radial-gradient(900px 520px at 50% -40%, rgba(59,130,246,.18), transparent 55%),
+                radial-gradient(900px 520px at 100% 120%, rgba(34,197,94,.10), transparent 40%);
+    min-height:360px;
+  }
+  .center-badge{
+    background:var(--blue); color:#fff; border-radius:22px; padding:12px 18px;
+    font-weight:800; display:inline-block; box-shadow:0 10px 28px rgba(2,8,23,.35);
+    font-size:18px; letter-spacing:.3px;
+  }
+  .metrics{
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:12px
+  }
+  .metric{
+    background:linear-gradient(180deg,#0b152a,#0d1b34); border:1px dashed var(--stroke);
+    border-radius:12px; padding:10px 12px; font-size:14px
+  }
+  table{width:100%; border-collapse:collapse; font-size:14px}
+  th,td{border-bottom:1px solid var(--stroke); padding:7px 8px; text-align:left}
+  th{color:var(--muted); font-weight:700; letter-spacing:.2px}
+  .legend{font-size:12.5px; color:var(--muted); margin-top:6px}
+  .grid-col{display:grid; gap:16px}
+  @media (max-width: 1050px){ main{grid-template-columns:1fr} }
+  @media print{
+    header .btn{display:none} body{background:#fff; color:#000}
+    .card{background:#fff; border-color:#bbb; box-shadow:none}
+    a{color:#000; text-decoration:none}
+  }
+</style>
+</head>
+<body data-theme="dark">
+<header>
+  <div>
+    <h1>Room 9 • Group 41 — Educational Quality Assurance (Mind Map)</h1>
+    <div class="sub">Module 6 • 14 Sep 2025 • Advisor: Ms. Sirikul Praesrisakul • Submission by MD Showket Hasan</div>
+  </div>
+  <div>
+    <button class="btn" id="theme">Toggle Theme</button>
+    <button class="btn" onclick="window.print()">Print / Save PDF</button>
+  </div>
+</header>
+
+<main>
+  <!-- Left column -->
+  <section class="grid-col">
+    <div class="card">
+      <div class="title"><span class="pill green">Input Factors</span></div>
+      <ul>
+        <li>Students & staff readiness</li>
+        <li>Curriculum design & timetable</li>
+        <li>Learning resources & labs</li>
+        <li>Infrastructure & parent comms</li>
+      </ul>
+      <div class="legend">Metric: Readiness index (time used %, materials prepared)<br>Artifact: Inputs checklist + timetable</div>
+    </div>
+
+    <div class="card">
+      <div class="title"><span class="pill purple">Internal QA</span></div>
+      <ul>
+        <li>Self‑assessment & peer review</li>
+        <li>Moderation & <strong>calibration</strong> (IRA ≥ 0.8)</li>
+        <li>Program monitoring</li>
+        <li>Student surveys</li>
+      </ul>
+      <div class="legend">Artifact: Calibration notes + exemplar set</div>
+    </div>
+  </section>
+
+  <!-- Center hub -->
+  <section class="hub card">
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center">
+      <div class="center-badge">Educational Quality Assurance</div>
+      <div class="metrics">
+        <div class="metric">Now: <strong>75%</strong> Proficient</div>
+        <div class="metric">Target: <strong>90%</strong> Proficient</div>
+        <div class="metric">Routine: Weekly science‑talk + 1 CER/week</div>
+        <div class="metric">Calibration: <strong>IRA ≥ 0.8</strong> (Fri)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Right column -->
+  <section class="grid-col">
+    <div class="card">
+      <div class="title"><span class="pill blue">Processes</span></div>
+      <ul>
+        <li>Teaching & learning routines (science‑talk)</li>
+        <li>Student assessment (CER writing)</li>
+        <li>Support services & vocab logs</li>
+        <li>Research / reflective activities</li>
+      </ul>
+      <div class="legend">Metric: Routine completion ≥ 90%<br>Artifact: Rubric band + vocab log page</div>
+    </div>
+
+    <div class="card">
+      <div class="title"><span class="pill red">Outcomes</span></div>
+      <ul>
+        <li>Student achievement (% Proficient)</li>
+        <li>Graduate readiness / employability</li>
+        <li>Stakeholder satisfaction</li>
+        <li>Societal impact</li>
+      </ul>
+      <div class="legend">Artifact: Progress bars + reteach list</div>
+    </div>
+  </section>
+
+  <!-- Bottom left -->
+  <section class="card">
+    <div class="title"><span class="pill orange">External QA</span></div>
+    <ul>
+      <li>Accreditation bodies & national standards</li>
+      <li>External audits & public reporting</li>
+      <li>Submission discipline (sign‑in/out; on‑time worksheets)</li>
+      <li>Parent / community summary</li>
+    </ul>
+    <div class="legend">Artifact: Standards index linking to evidence folders</div>
+  </section>
+
+  <!-- Bottom right -->
+  <section class="card">
+    <div class="title"><span class="pill gray">PDCA Cycle</span></div>
+    <ul>
+      <li><strong>Plan</strong>: Define goals, align rubric language</li>
+      <li><strong>Do</strong>: Implement plan, collect clip + scores</li>
+      <li><strong>Check</strong>: Analyze results vs goals, moderate</li>
+      <li><strong>Act</strong>: Adjust, standardize, publish exemplars</li>
+    </ul>
+    <div class="legend">Cycle time ≤ 1 week • Evidence bundle: clip + rubric + Q&A</div>
+  </section>
+
+  <!-- Group header -->
+  <section class="card" style="grid-column:1 / -1">
+    <div class="title"><span class="pill blue">Group Header — Room 9, Group 41</span></div>
+    <table>
+      <thead>
+        <tr><th>No.</th><th>Student ID</th><th>Name (EN)</th><th>Name (TH)</th><th>Role</th><th>Advisor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>24</td><td>680204401</td><td>John Rey Meguiso Utlang</td><td>นาย จอน เรย์ เมกุยโซ่ อุตลัง</td><td>Presenter / Evidence</td><td>Ms. Sirikul Praesrisakul</td></tr>
+        <tr><td>25</td><td>670203320</td><td>MD Showket Hasan</td><td>นาย MD Showket Hasan</td><td>Presenter / Processes</td><td>Ms. Sirikul Praesrisakul</td></tr>
+        <tr><td>26</td><td>680204433</td><td>Brian John Leigh</td><td>นาย ไบรอัน จอห์น ลีจ์</td><td>Facilitator / Inputs</td><td>Ms. Sirikul Praesrisakul</td></tr>
+        <tr><td>27</td><td>680204478</td><td>Dana Erika Barcelo Calo</td><td>นางสาว ดาน่า เอริก้า บาเซโล่ คาโร่</td><td>Visual Mapper / Outcomes</td><td>Ms. Sirikul Praesrisakul</td></tr>
+        <tr><td>28</td><td>680204479</td><td>Akshay Bist</td><td>นาย อัคชาย บิสต์</td><td>Timekeeper / EQA</td><td>Ms. Sirikul Praesrisakul</td></tr>
+      </tbody>
+    </table>
+    <div class="legend">Submission deadline: Mon, 15 Sep 2025, 11:59 p.m. — Summary PDF + A4 mind map photo + links (clip, rubric, Q&A)</div>
+  </section>
+</main>
+
+<script>
+document.getElementById('theme').addEventListener('click',()=>{
+  document.body.setAttribute('data-theme', document.body.getAttribute('data-theme')==='light'?'dark':'light');
+});
+</script>
+</body>
+</html>
